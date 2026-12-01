@@ -1,0 +1,10 @@
+{
+  "_comment": "Expected price range per unit (INR) for each product. Rates outside the range are flagged as PRICE_ANOMALY. Fictional data.",
+  "Dry coconut": {"unit": "piece", "min": 12, "max": 20},
+  "Tender coconut": {"unit": "piece", "min": 20, "max": 35},
+  "Copra": {"unit": "kg", "min": 90, "max": 140},
+  "Coconut oil": {"unit": "litre", "min": 180, "max": 260},
+  "Coir rope": {"unit": "kg", "min": 40, "max": 70},
+  "Turmeric": {"unit": "kg", "min": 110, "max": 170},
+  "Red chilli": {"unit": "kg", "min": 150, "max": 230}
+}
