@@ -60,7 +60,7 @@ def make_groq_vision_llm(model: str | None = None, api_key: str | None = None, r
     """Vision model on Groq. Set VISION_MODEL to change it (check console.groq.com -> Models)."""
     from groq import Groq
     client = Groq(api_key=api_key or os.environ["GROQ_API_KEY"])
-    model = model or os.environ.get("VISION_MODEL", "qwen/qwen3.6-27b")
+    model = model or os.environ.get("VISION_MODEL", "qwen/qwen3.8-27b")
 
     def llm(instructions: str, image_path: str | None, history: list[dict]) -> str:
         content: list[dict] = [{"type": "text", "text": instructions}]

@@ -21,7 +21,7 @@ Invoice image ──► Vision LLM ──► JSON ──► Pydantic schema ─�
 AI agent (tool calling): "Which invoices need attention?" ──► list / check / summarise / search tools
 ```
 
-1. **Extraction** (`extractor.py`): a vision LLM (Qwen 3.6 27B on Groq) copies the printed values into JSON.
+1. **Extraction** (`extractor.py`): a vision LLM (Qwen 3.8 27B on Groq) copies the printed values into JSON.
    If the JSON breaks the schema, the error is sent back and the model corrects itself (up to 3 tries).
 2. **Validation** (`validator.py`): plain Python checks line totals, subtotal, forwarding %, insurance 0.3%,
    grand total, prices against a rate card, duplicate invoice numbers, and missing or future dates.
@@ -66,9 +66,12 @@ uvicorn api:app --reload                        # REST API at http://127.0.0.1:8
 python -m invoice_agent.generate --n 40         # regenerate the synthetic dataset
 ```
 
-## Deploy (live demo)
-The app runs on a free Hugging Face Space. `deploy/deploy_space.py` creates the Space, saves the Groq key as a hidden secret and uploads the code; the **deploy to Hugging Face** GitHub Action runs it after every push to `main` and after each evaluation.
-Setup once in GitHub > Settings > Secrets and variables > Actions: secrets `HF_TOKEN` and `GROQ_API_KEY`, variable `HF_SPACE` (for example `your-hf-name/invoice-intelligence-agent`).
+## Live demo
+Runs free on **Streamlit Community Cloud**: [`demo/streamlit_app.py`](demo/streamlit_app.py) with its own [`demo/requirements.txt`](demo/requirements.txt). Sample invoices use the extractions saved by the evaluation, so they open instantly; uploads are read live. The Groq key is a Streamlit secret, never in the code.
+
+```bash
+streamlit run demo/streamlit_app.py     # run the same demo locally
+```
 
 ## Tech stack
-Python · Vision LLM (Qwen 3.6 27B via Groq) · LLM tool calling / AI agents · Pydantic · Pillow · Gradio · FastAPI · pytest · GitHub Actions
+Python · Vision LLM (Qwen 3.8 27B via Groq) · LLM tool calling / AI agents · Pydantic · Pillow · Gradio · FastAPI · pytest · GitHub Actions

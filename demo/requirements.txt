@@ -1,0 +1,5 @@
+# Used by Streamlit Community Cloud (it reads the requirements file next to the app first).
+pydantic>=2
+pillow
+groq
+streamlit
