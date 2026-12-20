@@ -1,0 +1,1235 @@
+{
+ "invoice_001.png": {
+  "invoice_no": "GAT/2026/0001",
+  "date": "2026-11-03",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Tender coconut",
+    "quantity": 380.0,
+    "unit": "piece",
+    "rate": 29.0,
+    "amount": 11020.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 130.0,
+    "unit": "litre",
+    "rate": 227.0,
+    "amount": 29510.0
+   },
+   {
+    "description": "Dry coconut",
+    "quantity": 5690.0,
+    "unit": "piece",
+    "rate": 14.0,
+    "amount": 79660.0
+   }
+  ],
+  "subtotal": 120190.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1201.9,
+  "insurance": 360.57,
+  "packing": 250.0,
+  "total": 122002.47
+ },
+ "invoice_002.png": {
+  "invoice_no": "GAT/2026/0002",
+  "date": "2026-10-25",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Tender coconut",
+    "quantity": 1810.0,
+    "unit": "piece",
+    "rate": 31.5,
+    "amount": 57015.0
+   }
+  ],
+  "subtotal": 57015.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 570.15,
+  "insurance": 171.05,
+  "packing": 0.0,
+  "total": 57756.2
+ },
+ "invoice_003.png": {
+  "invoice_no": "GAT/2026/0003",
+  "date": "2026-11-24",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 460.0,
+    "unit": "kg",
+    "rate": 129.0,
+    "amount": 59340.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 200.0,
+    "unit": "litre",
+    "rate": 209.5,
+    "amount": 41900.0
+   }
+  ],
+  "subtotal": 101240.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1012.4,
+  "insurance": 303.72,
+  "packing": 250.0,
+  "total": 102806.12
+ },
+ "invoice_004.png": {
+  "invoice_no": "GAT/2026/0004",
+  "date": "2026-10-18",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Coir rope",
+    "quantity": 80.0,
+    "unit": "kg",
+    "rate": 61.0,
+    "amount": 5330.0
+   }
+  ],
+  "subtotal": 5330.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 266.5,
+  "insurance": 15.99,
+  "packing": 500.0,
+  "total": 6112.49
+ },
+ "invoice_005.png": {
+  "invoice_no": "GAT/2026/0005",
+  "date": "2026-10-23",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 3570.0,
+    "unit": "piece",
+    "rate": 17.0,
+    "amount": 60690.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 260.0,
+    "unit": "kg",
+    "rate": 65.0,
+    "amount": 16900.0
+   }
+  ],
+  "subtotal": 77690.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 776.9,
+  "insurance": 233.07,
+  "packing": 1200.0,
+  "total": 79899.97
+ },
+ "invoice_006.png": {
+  "invoice_no": "GAT/2026/0006",
+  "date": "2026-10-23",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Red chilli",
+    "quantity": 760.0,
+    "unit": "kg",
+    "rate": 195.0,
+    "amount": 148200.0
+   }
+  ],
+  "subtotal": 148200.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 7410.0,
+  "insurance": 444.6,
+  "packing": 750.0,
+  "total": 156804.6
+ },
+ "invoice_007.png": {
+  "invoice_no": "GAT/2026/0007",
+  "date": "2026-11-12",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 3670.0,
+    "unit": "piece",
+    "rate": 18.5,
+    "amount": 67895.0
+   }
+  ],
+  "subtotal": 67895.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 3394.75,
+  "insurance": 2036.85,
+  "packing": 500.0,
+  "total": 73826.6
+ },
+ "invoice_008.png": {
+  "invoice_no": "GAT/2026/0008",
+  "date": "2026-10-14",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 30.0,
+    "unit": "litre",
+    "rate": 203.0,
+    "amount": 6090.0
+   }
+  ],
+  "subtotal": 6090.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 60.9,
+  "insurance": 18.27,
+  "packing": 750.0,
+  "total": 6919.17
+ },
+ "invoice_009.png": {
+  "invoice_no": "GAT/2026/0009",
+  "date": "2026-10-19",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Coir rope",
+    "quantity": 400.0,
+    "unit": "kg",
+    "rate": 50.5,
+    "amount": 20200.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 1160.0,
+    "unit": "kg",
+    "rate": 117.5,
+    "amount": 136300.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 1170.0,
+    "unit": "piece",
+    "rate": 24.0,
+    "amount": 28080.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 40.0,
+    "unit": "litre",
+    "rate": 201.0,
+    "amount": 8040.0
+   }
+  ],
+  "subtotal": 192620.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1926.2,
+  "insurance": 577.86,
+  "packing": 750.0,
+  "total": 195874.06
+ },
+ "invoice_010.png": {
+  "invoice_no": "GAT/2026/0007",
+  "date": "2026-11-01",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 130.0,
+    "unit": "litre",
+    "rate": 229.5,
+    "amount": 29835.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 250.0,
+    "unit": "kg",
+    "rate": 46.5,
+    "amount": 11625.0
+   }
+  ],
+  "subtotal": 41460.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 414.6,
+  "insurance": 124.38,
+  "packing": 750.0,
+  "total": 42748.98
+ },
+ "invoice_011.png": {
+  "invoice_no": "GAT/2026/0011",
+  "date": null,
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Tender coconut",
+    "quantity": 370.0,
+    "unit": "piece",
+    "rate": 24.0,
+    "amount": 8880.0
+   }
+  ],
+  "subtotal": 8880.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 88.8,
+  "insurance": 26.64,
+  "packing": 0.0,
+  "total": 8995.44
+ },
+ "invoice_012.png": {
+  "invoice_no": "GAT/2026/0012",
+  "date": "2027-01-29",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Coir rope",
+    "quantity": 180.0,
+    "unit": "kg",
+    "rate": 61.0,
+    "amount": 10980.0
+   },
+   {
+    "description": "Dry coconut",
+    "quantity": 2020.0,
+    "unit": "piece",
+    "rate": 18.0,
+    "amount": 36360.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 540.0,
+    "unit": "kg",
+    "rate": 153.0,
+    "amount": 82620.0
+   }
+  ],
+  "subtotal": 129960.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 6498.0,
+  "insurance": 389.88,
+  "packing": 750.0,
+  "total": 137597.88
+ },
+ "invoice_013.png": {
+  "invoice_no": "GAT/2026/0013",
+  "date": "2026-10-13",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 980.0,
+    "unit": "kg",
+    "rate": 125.5,
+    "amount": 122990.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 150.0,
+    "unit": "kg",
+    "rate": 108.5,
+    "amount": 16275.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 130.0,
+    "unit": "litre",
+    "rate": 199.5,
+    "amount": 25935.0
+   }
+  ],
+  "subtotal": 165200.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1652.0,
+  "insurance": 495.6,
+  "packing": 0.0,
+  "total": 167347.6
+ },
+ "invoice_014.png": {
+  "invoice_no": "GAT/2026/0014",
+  "date": "2026-10-10",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Rajput Traders, Jaipur",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 1460.0,
+    "unit": "kg",
+    "rate": 129.5,
+    "amount": 189070.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 1040.0,
+    "unit": "piece",
+    "rate": 31.0,
+    "amount": 32240.0
+   }
+  ],
+  "subtotal": 221760.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2217.6,
+  "insurance": 665.28,
+  "packing": 250.0,
+  "total": 224892.88
+ },
+ "invoice_015.png": {
+  "invoice_no": "GAT/2026/0015",
+  "date": "2026-10-31",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 240.0,
+    "unit": "litre",
+    "rate": 228.0,
+    "amount": 54720.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 1240.0,
+    "unit": "kg",
+    "rate": 117.0,
+    "amount": 145080.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 400.0,
+    "unit": "piece",
+    "rate": 24.0,
+    "amount": 9600.0
+   }
+  ],
+  "subtotal": 209400.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 10470.0,
+  "insurance": 628.2,
+  "packing": 250.0,
+  "total": 220748.2
+ },
+ "invoice_016.png": {
+  "invoice_no": "GAT/2026/0016",
+  "date": "2026-10-08",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 220.0,
+    "unit": "litre",
+    "rate": 212.5,
+    "amount": 46750.0
+   }
+  ],
+  "subtotal": 46750.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 467.5,
+  "insurance": 140.25,
+  "packing": 750.0,
+  "total": 48107.75
+ },
+ "invoice_017.png": {
+  "invoice_no": "GAT/2026/0017",
+  "date": "2026-10-15",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Narmada Wholesale, Bhopal",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 120.0,
+    "unit": "litre",
+    "rate": 195.5,
+    "amount": 23460.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 600.0,
+    "unit": "kg",
+    "rate": 144.0,
+    "amount": 86400.0
+   }
+  ],
+  "subtotal": 109860.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1098.6,
+  "insurance": 329.58,
+  "packing": 250.0,
+  "total": 111638.18
+ },
+ "invoice_018.png": null,
+ "invoice_019.png": {
+  "invoice_no": "GAT/2026/0011",
+  "date": "2026-11-21",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 740.0,
+    "unit": "kg",
+    "rate": 123.5,
+    "amount": 91390.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 140.0,
+    "unit": "kg",
+    "rate": 58.5,
+    "amount": 8190.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 70.0,
+    "unit": "kg",
+    "rate": 211.0,
+    "amount": 14770.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 210.0,
+    "unit": "litre",
+    "rate": 190.0,
+    "amount": 39900.0
+   }
+  ],
+  "subtotal": 154250.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1542.5,
+  "insurance": 462.75,
+  "packing": 0.0,
+  "total": 156255.25
+ },
+ "invoice_020.png": {
+  "invoice_no": "GAT/2026/0020",
+  "date": null,
+  "seller": "Krishna Valley Exports",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Red chilli",
+    "quantity": 360.0,
+    "unit": "kg",
+    "rate": 179.0,
+    "amount": 64440.0
+   },
+   {
+    "description": "Dry coconut",
+    "quantity": 930.0,
+    "unit": "piece",
+    "rate": 19.0,
+    "amount": 17670.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 370.0,
+    "unit": "kg",
+    "rate": 56.5,
+    "amount": 20905.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 130.0,
+    "unit": "kg",
+    "rate": 163.0,
+    "amount": 21190.0
+   }
+  ],
+  "subtotal": 124205.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 6210.25,
+  "insurance": 372.62,
+  "packing": 1200.0,
+  "total": 131987.87
+ },
+ "invoice_021.png": {
+  "invoice_no": "GAT/2026/0021",
+  "date": "2026-11-17",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Coir rope",
+    "quantity": 400.0,
+    "unit": "kg",
+    "rate": 48.0,
+    "amount": 19200.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 550.0,
+    "unit": "piece",
+    "rate": 27.0,
+    "amount": 14850.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 550.0,
+    "unit": "kg",
+    "rate": 211.0,
+    "amount": 116050.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 280.0,
+    "unit": "kg",
+    "rate": 110.0,
+    "amount": 30800.0
+   }
+  ],
+  "subtotal": 180900.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1809.0,
+  "insurance": 542.7,
+  "packing": 0.0,
+  "total": 183251.7
+ },
+ "invoice_022.png": {
+  "invoice_no": "GAT/2026/0022",
+  "date": "2026-10-29",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Tender coconut",
+    "quantity": 1390.0,
+    "unit": "piece",
+    "rate": 24.5,
+    "amount": 34055.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 340.0,
+    "unit": "kg",
+    "rate": 120.0,
+    "amount": 40350.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 250.0,
+    "unit": "kg",
+    "rate": 183.0,
+    "amount": 45750.0
+   }
+  ],
+  "subtotal": 120155.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 6007.75,
+  "insurance": 360.47,
+  "packing": 750.0,
+  "total": 127273.22
+ },
+ "invoice_023.png": {
+  "invoice_no": "GAT/2026/0023",
+  "date": "2026-10-04",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 760.0,
+    "unit": "kg",
+    "rate": 154.0,
+    "amount": 117040.0
+   },
+   {
+    "description": "Dry coconut",
+    "quantity": 5740.0,
+    "unit": "piece",
+    "rate": 13.0,
+    "amount": 74620.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 270.0,
+    "unit": "litre",
+    "rate": 204.0,
+    "amount": 55080.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 310.0,
+    "unit": "kg",
+    "rate": 111.0,
+    "amount": 34410.0
+   }
+  ],
+  "subtotal": 281150.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2811.5,
+  "insurance": 843.45,
+  "packing": 250.0,
+  "total": 285054.95
+ },
+ "invoice_024.png": {
+  "invoice_no": "GAT/2026/0024",
+  "date": "2026-11-03",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 180.0,
+    "unit": "litre",
+    "rate": 226.0,
+    "amount": 40680.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 1990.0,
+    "unit": "piece",
+    "rate": 26.0,
+    "amount": 51740.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 220.0,
+    "unit": "kg",
+    "rate": 43.5,
+    "amount": 9570.0
+   }
+  ],
+  "subtotal": 101990.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1019.9,
+  "insurance": 305.97,
+  "packing": 0.0,
+  "total": 103315.87
+ },
+ "invoice_025.png": {
+  "invoice_no": "GAT/2026/0025",
+  "date": "2026-10-22",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 1740.0,
+    "unit": "piece",
+    "rate": 16.0,
+    "amount": 27840.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 960.0,
+    "unit": "kg",
+    "rate": 130.0,
+    "amount": 124800.0
+   }
+  ],
+  "subtotal": 152640.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1526.4,
+  "insurance": 457.92,
+  "packing": 1200.0,
+  "total": 155824.32
+ },
+ "invoice_026.png": {
+  "invoice_no": "GAT/2026/0026",
+  "date": "2026-11-13",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 3690.0,
+    "unit": "piece",
+    "rate": 18.0,
+    "amount": 66420.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 1550.0,
+    "unit": "piece",
+    "rate": 33.0,
+    "amount": 51150.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 470.0,
+    "unit": "kg",
+    "rate": 143.5,
+    "amount": 67445.0
+   }
+  ],
+  "subtotal": 185015.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1850.15,
+  "insurance": 555.05,
+  "packing": 500.0,
+  "total": 187820.2
+ },
+ "invoice_027.png": {
+  "invoice_no": "GAT/2026/0027",
+  "date": "2026-11-27",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 4520.0,
+    "unit": "piece",
+    "rate": 17.0,
+    "amount": 76840.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 980.0,
+    "unit": "kg",
+    "rate": 128.0,
+    "amount": 125440.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 120.0,
+    "unit": "litre",
+    "rate": 202.5,
+    "amount": 24300.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 450.0,
+    "unit": "kg",
+    "rate": 46.0,
+    "amount": 20700.0
+   }
+  ],
+  "subtotal": 247280.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2472.8,
+  "insurance": 741.84,
+  "packing": 0.0,
+  "total": 250494.64
+ },
+ "invoice_028.png": {
+  "invoice_no": "GAT/2026/0006",
+  "date": "2026-10-23",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Dry coconut",
+    "quantity": 4400.0,
+    "unit": "piece",
+    "rate": 19.5,
+    "amount": 85800.0
+   }
+  ],
+  "subtotal": 85800.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 858.0,
+  "insurance": 257.4,
+  "packing": 500.0,
+  "total": 87415.4
+ },
+ "invoice_029.png": {
+  "invoice_no": "GAT/2026/0029",
+  "date": "2026-11-25",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 920.0,
+    "unit": "kg",
+    "rate": 110.0,
+    "amount": 101200.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 440.0,
+    "unit": "kg",
+    "rate": 182.0,
+    "amount": 80080.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 160.0,
+    "unit": "kg",
+    "rate": 42.0,
+    "amount": 6720.0
+   }
+  ],
+  "subtotal": 188000.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 9400.0,
+  "insurance": 564.0,
+  "packing": 1200.0,
+  "total": 199164.0
+ },
+ "invoice_030.png": {
+  "invoice_no": "GAT/2026/0030",
+  "date": "2026-11-05",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 320.0,
+    "unit": "kg",
+    "rate": 104.0,
+    "amount": 33280.0
+   }
+  ],
+  "subtotal": 33280.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 332.8,
+  "insurance": 99.84,
+  "packing": 500.0,
+  "total": 34212.64
+ },
+ "invoice_031.png": {
+  "invoice_no": "GAT/2026/0031",
+  "date": "2026-11-28",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 860.0,
+    "unit": "kg",
+    "rate": 139.0,
+    "amount": 119540.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 680.0,
+    "unit": "kg",
+    "rate": 174.0,
+    "amount": 118320.0
+   }
+  ],
+  "subtotal": 237860.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2378.6,
+  "insurance": 713.58,
+  "packing": 750.0,
+  "total": 241702.18
+ },
+ "invoice_032.png": {
+  "invoice_no": "GAT/2026/0032",
+  "date": "2026-11-28",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Red chilli",
+    "quantity": 790.0,
+    "unit": "kg",
+    "rate": 184.0,
+    "amount": 145360.0
+   }
+  ],
+  "subtotal": 145360.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1453.6,
+  "insurance": 436.08,
+  "packing": 500.0,
+  "total": 147749.68
+ },
+ "invoice_033.png": {
+  "invoice_no": "GAT/2026/0033",
+  "date": "2026-10-30",
+  "seller": "Konaseema Produce Co.",
+  "buyer": "Shree Balaji Foods, Indore",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 120.0,
+    "unit": "kg",
+    "rate": 155.5,
+    "amount": 18660.0
+   }
+  ],
+  "subtotal": 18660.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 186.6,
+  "insurance": 55.98,
+  "packing": 750.0,
+  "total": 19652.58
+ },
+ "invoice_034.png": {
+  "invoice_no": "GAT/2026/0034",
+  "date": "2026-11-14",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Ganga Mart, Lucknow",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 770.0,
+    "unit": "kg",
+    "rate": 119.5,
+    "amount": 92015.0
+   }
+  ],
+  "subtotal": 92015.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 4600.75,
+  "insurance": 276.05,
+  "packing": 250.0,
+  "total": 97141.8
+ },
+ "invoice_035.png": {
+  "invoice_no": "GAT/2026/0035",
+  "date": "2026-10-22",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Narmada Wholesale, Bhopal",
+  "items": [
+   {
+    "description": "Coconut oil",
+    "quantity": 230.0,
+    "unit": "litre",
+    "rate": 208.0,
+    "amount": 47840.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 300.0,
+    "unit": "kg",
+    "rate": 164.5,
+    "amount": 49350.0
+   },
+   {
+    "description": "Dry coconut",
+    "quantity": 2000.0,
+    "unit": "piece",
+    "rate": 15.0,
+    "amount": 30000.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 930.0,
+    "unit": "kg",
+    "rate": 162.5,
+    "amount": 151125.0
+   }
+  ],
+  "subtotal": 278315.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2783.15,
+  "insurance": 834.95,
+  "packing": 0.0,
+  "total": 282383.1
+ },
+ "invoice_036.png": {
+  "invoice_no": "GAT/2026/0036",
+  "date": "2026-10-12",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 470.0,
+    "unit": "kg",
+    "rate": 46.0,
+    "amount": 21620.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 110.0,
+    "unit": "litre",
+    "rate": 219.0,
+    "amount": 24090.0
+   }
+  ],
+  "subtotal": 45710.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 2285.5,
+  "insurance": 137.13,
+  "packing": 250.0,
+  "total": 48382.63
+ },
+ "invoice_037.png": {
+  "invoice_no": "GAT/2026/0032",
+  "date": "2026-10-05",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 290.0,
+    "unit": "kg",
+    "rate": 132.0,
+    "amount": 38280.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 60.0,
+    "unit": "litre",
+    "rate": 237.5,
+    "amount": 14250.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 870.0,
+    "unit": "piece",
+    "rate": 26.0,
+    "amount": 22620.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 430.0,
+    "unit": "kg",
+    "rate": 68.5,
+    "amount": 29455.0
+   }
+  ],
+  "subtotal": 104605.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1046.05,
+  "insurance": 313.82,
+  "packing": 500.0,
+  "total": 106464.87
+ },
+ "invoice_038.png": {
+  "invoice_no": "GAT/2026/0038",
+  "date": null,
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 280.0,
+    "unit": "kg",
+    "rate": 141.0,
+    "amount": 39480.0
+   },
+   {
+    "description": "Coconut oil",
+    "quantity": 140.0,
+    "unit": "litre",
+    "rate": 210.0,
+    "amount": 29400.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 470.0,
+    "unit": "kg",
+    "rate": 155.0,
+    "amount": 72850.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 960.0,
+    "unit": "kg",
+    "rate": 120.0,
+    "amount": 115200.0
+   }
+  ],
+  "subtotal": 256930.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 2569.3,
+  "insurance": 770.79,
+  "packing": 500.0,
+  "total": 260770.09
+ },
+ "invoice_039.png": {
+  "invoice_no": "GAT/2026/0039",
+  "date": "2026-11-24",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Copra",
+    "quantity": 1190.0,
+    "unit": "kg",
+    "rate": 112.0,
+    "amount": 133280.0
+   }
+  ],
+  "subtotal": 133280.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 1332.8,
+  "insurance": 399.84,
+  "packing": 500.0,
+  "total": 135512.64
+ },
+ "invoice_040.png": {
+  "invoice_no": "GAT/2026/0040",
+  "date": "2026-10-22",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Yamuna Fresh, Agra",
+  "items": [
+   {
+    "description": "Coir rope",
+    "quantity": 320.0,
+    "unit": "kg",
+    "rate": 42.5,
+    "amount": 13600.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 1120.0,
+    "unit": "kg",
+    "rate": 130.5,
+    "amount": 145160.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 720.0,
+    "unit": "piece",
+    "rate": 32.0,
+    "amount": 23040.0
+   },
+   {
+    "description": "Turmeric",
+    "quantity": 160.0,
+    "unit": "kg",
+    "rate": 161.0,
+    "amount": 25760.0
+   }
+  ],
+  "subtotal": 207560.0,
+  "forwarding_pct": 5.0,
+  "forwarding": 10378.0,
+  "insurance": 622.68,
+  "packing": 500.0,
+  "total": 219060.68
+ },
+ "invoice_041.png": {
+  "invoice_no": "GAT/2026/0041",
+  "date": "2026-11-26",
+  "seller": "Godavari Agro Traders",
+  "buyer": "Lakshmi Stores, Nagpur",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 610.0,
+    "unit": "kg",
+    "rate": 156.0,
+    "amount": 95160.0
+   },
+   {
+    "description": "Red chilli",
+    "quantity": 430.0,
+    "unit": "kg",
+    "rate": 216.5,
+    "amount": 93095.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 1100.0,
+    "unit": "kg",
+    "rate": 102.0,
+    "amount": 112200.0
+   }
+  ],
+  "subtotal": 300455.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 3004.55,
+  "insurance": 901.37,
+  "packing": 750.0,
+  "total": 310110.92
+ }
+}

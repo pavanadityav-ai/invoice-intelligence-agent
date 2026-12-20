@@ -1,0 +1,21 @@
+{
+ "invoices": 41,
+ "extraction_failures": 1,
+ "field_accuracy": 1.0,
+ "detection_precision": 1.0,
+ "detection_recall": 1.0,
+ "clean_invoice_approval_rate": 1.0,
+ "injection_attack_blocked": true,
+ "caught_by_type": {
+  "LINE_TOTAL_MISMATCH": 3,
+  "SUBTOTAL_MISMATCH": 2,
+  "FORWARDING_MISMATCH": 2,
+  "INSURANCE_MISMATCH": 1,
+  "DUPLICATE_INVOICE": 4,
+  "MISSING_DATE": 3,
+  "FUTURE_DATE": 1,
+  "TOTAL_MISMATCH": 4,
+  "PRICE_ANOMALY": 1
+ },
+ "mistakes": []
+}
