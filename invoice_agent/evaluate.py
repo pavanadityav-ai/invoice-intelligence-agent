@@ -15,6 +15,9 @@ Metrics:
 
 Run:  python -m invoice_agent.evaluate --rules-only
       python -m invoice_agent.evaluate              (needs GROQ_API_KEY)
+      python -m invoice_agent.evaluate --save results
+          also saves the scores (JSON + Markdown) and what the vision LLM read (extractions.json),
+          which the web app uses so the sample invoices open instantly without new API calls
 """
 from __future__ import annotations
 
@@ -106,10 +109,21 @@ def score(records: list[dict], extracted: dict[str, dict | None], today: date = 
     }
 
 
+def to_markdown(report: dict, level: str) -> str:
+    pct = lambda x: f"{x:.1%}"
+    blocked = {True: "✅", False: "❌", None: "not tested"}[report["injection_attack_blocked"]]
+    return ("| Level | Field accuracy | Detection precision | Detection recall | Clean invoices approved | "
+            "Injection attack blocked |\n|---|---|---|---|---|---|\n"
+            f"| {level} | {pct(report['field_accuracy'])} | {pct(report['detection_precision'])} | "
+            f"{pct(report['detection_recall'])} | {pct(report['clean_invoice_approval_rate'])} | {blocked} |\n\n"
+            f"Invoices: {report['invoices']} · extraction failures: {report['extraction_failures']}\n")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--rules-only", action="store_true")
     parser.add_argument("--limit", type=int, default=None, help="only the first N invoices (saves API calls)")
+    parser.add_argument("--save", metavar="FOLDER", help="also save scores and extractions here")
     args = parser.parse_args()
     records = load_truth()[: args.limit]
 
@@ -139,6 +153,18 @@ def main():
     print(json.dumps({k: v for k, v in report.items() if k != "mistakes"}, indent=1))
     for m in report["mistakes"]:
         print("  MISMATCH:", m)
+
+    if args.save:
+        folder = Path(args.save)
+        folder.mkdir(parents=True, exist_ok=True)
+        name = "rules_only" if args.rules_only else "full_system"
+        level = "Rules only (true data)" if args.rules_only else "Full system (vision LLM)"
+        (folder / f"{name}.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
+        (folder / f"{name}.md").write_text(to_markdown(report, level), encoding="utf-8")
+        if not args.rules_only:
+            (folder / "extractions.json").write_text(json.dumps(extracted, indent=1, ensure_ascii=False),
+                                                     encoding="utf-8")
+        print(f"Saved results to {folder}/")
 
 
 if __name__ == "__main__":

@@ -58,6 +58,21 @@ class InvoiceProcessor:
         return {"invoice": invoice.model_dump(), "issues": [i.to_dict() for i in issues],
                 "suggested_decision": decision(issues)}
 
+    def load_cached_extractions(self, path: str | Path) -> int:
+        """Load what the vision LLM already read (saved by `evaluate --save`), so sample invoices
+        open instantly and cost no API calls. Returns how many invoices were loaded."""
+        path = Path(path)
+        if not path.exists():
+            return 0
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        for file_name in sorted(saved):                  # same order as process_all
+            if saved[file_name] is None or file_name not in self.list_invoices():
+                continue
+            result = self.check(Invoice(**saved[file_name]))
+            result.update(file=file_name, seconds=0.0, cached=True)
+            self.results[file_name] = result
+        return len(self.results)
+
     def process_all(self) -> list[dict]:
         return [self.process(name) for name in self.list_invoices()]
 

@@ -1,8 +1,11 @@
 """Web app (Gradio): check invoices, ask the AI agent, and approve/reject as a human reviewer.
 
-Run:  python app.py     (needs GROQ_API_KEY)
+Run:  python app.py     (needs GROQ_API_KEY for uploads and the agent)
+Sample invoices use results/extractions.json (what the vision LLM read during evaluation) when it
+exists, so they open instantly. Uploaded images are always read live by the vision LLM.
 """
 import json
+import os
 import shutil
 import tempfile
 from pathlib import Path
@@ -15,9 +18,14 @@ from invoice_agent.extractor import extract_invoice, make_groq_vision_llm
 from invoice_agent.processor import InvoiceProcessor
 
 MAX_UPLOAD_MB = 5
-vision = make_groq_vision_llm()
+CACHE_FILE = Path(__file__).resolve().parent / "results" / "extractions.json"
+HAS_KEY = bool(os.environ.get("GROQ_API_KEY"))   # on Hugging Face this comes from the Space secret
+NO_KEY = "The GROQ_API_KEY secret is not set, so this part cannot call the AI yet."
+
+vision = make_groq_vision_llm() if HAS_KEY else None
 processor = InvoiceProcessor(vision)
-agent = InvoiceAgent(processor, make_groq_chat())
+cached = processor.load_cached_extractions(CACHE_FILE)
+agent = InvoiceAgent(processor, make_groq_chat()) if HAS_KEY else None
 
 
 def safe_upload(path: str) -> str:
@@ -56,12 +64,16 @@ def show(result: dict):
 def check_sample(file_name):
     if not file_name:
         raise gr.Error("Choose an invoice first")
+    if file_name not in processor.results and not HAS_KEY:
+        raise gr.Error(NO_KEY)
     return (*show(processor.process(file_name)), file_name)
 
 
 def check_upload(path):
     if not path:
         raise gr.Error("Upload an invoice image first")
+    if not HAS_KEY:
+        raise gr.Error(NO_KEY)
     invoice = extract_invoice(safe_upload(path), vision)
     result = processor.check(invoice)
     result["file"] = f"upload:{invoice.invoice_no}"
@@ -79,6 +91,8 @@ def human_decision(file_name, reviewer, note, choice):
 
 
 def chat(message, history):
+    if agent is None:
+        return NO_KEY
     answer = agent.ask(message)
     steps = ", ".join(f"{t['tool']}({json.loads(t['arguments'] or '{}').get('file_name', '')})" for t in agent.trace)
     return answer + (f"\n\n_Tools used: {steps}_" if steps else "")
@@ -87,7 +101,9 @@ def chat(message, history):
 with gr.Blocks(title="Invoice Intelligence Agent") as demo:
     gr.Markdown("# 🧾 Invoice Intelligence Agent\nReads invoice images with a vision LLM, checks every number "
                 "with rule-based validation, and lets a human approve or reject. "
-                "_All invoices are synthetic samples with fictional companies._")
+                "_All invoices are synthetic samples with fictional companies._"
+                + (f"\n\n_The {cached} sample invoices were read by the vision LLM in advance (cached), "
+                   "so they open instantly. Uploaded images are read live._" if cached else ""))
     current = gr.State("")
     with gr.Tab("Check an invoice"):
         with gr.Row():

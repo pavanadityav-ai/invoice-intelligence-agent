@@ -1,0 +1,30 @@
+# Runs both evaluation levels on GitHub's computers and saves the scores in results/.
+# The full level sends all 41 invoice images to the vision LLM. Start it from
+# the Actions tab > evaluate > Run workflow. Needs the GROQ_API_KEY secret.
+name: evaluate
+on:
+  workflow_dispatch:
+permissions:
+  contents: write                    # lets the job commit results/ back to the repo
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pydantic pillow groq
+      - run: python -m invoice_agent.evaluate --rules-only --save results
+      - run: python -m invoice_agent.evaluate --save results | tee results/full_system_log.txt
+        shell: bash                  # makes the step fail if the evaluation fails
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      - run: cat results/rules_only.md results/full_system.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the scores
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Evaluation results from GitHub Actions" || echo "No changes"
+          git push
