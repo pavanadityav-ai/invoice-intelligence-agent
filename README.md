@@ -1,5 +1,10 @@
 # 🧾 Invoice Intelligence Agent
 
+[![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pavan-invoice-agent.streamlit.app)
+
+**▶ Live demo: [pavan-invoice-agent.streamlit.app](https://pavan-invoice-agent.streamlit.app)** (free server: if it was asleep, click *Yes, get this app back up* and wait about a minute)
+
+
 An AI system that **reads invoice images, extracts the data, checks every number, catches mistakes and fraud
 signals, and explains them**, with a human making the final approve/reject decision.
 
@@ -36,9 +41,13 @@ AI agent (tool calling): "Which invoices need attention?" ──► list / check
 | Level | What it tests | Field accuracy | Detection precision | Detection recall | Clean invoices approved | Injection attack blocked |
 |---|---|---|---|---|---|---|
 | Rules only (true data) | validation logic | 100% | 100% | 100% | 100% | ✅ |
-| Full system (vision LLM) | extraction + validation | _fill in_ | _fill in_ | _fill in_ | _fill in_ | _fill in_ |
+| Full system (vision LLM) | extraction + validation | 100% | 100% | 100% | 100% | ✅ |
 
 The dataset has 22 invoices with 9 kinds of mistakes, plus 19 clean ones.
+
+Run on 22 Dec 2026 with `qwen/qwen3.8-27b` (vision) on Groq: all 41 images read, 0 extraction failures. [`results/full_system_log.txt`](results/full_system_log.txt) has the full log.
+
+**How to read this honestly:** the invoices are synthetic and cleanly printed, so a strong vision model reads them perfectly. Real scanned or photographed invoices (blur, stamps, handwriting) would score lower; that is the next test to add. One earlier run lost an invoice to a Groq rate limit (429), so the extractor now waits for the one-minute window before retrying.
 
 The full-system scores come from a real run: the **evaluate** GitHub Action sends all 41 images to the vision LLM and commits the scores, the log and every extraction to [`results/`](results/). The web app reuses those extractions, so the sample invoices open instantly; uploads are always read live.
 
