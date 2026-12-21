@@ -56,7 +56,7 @@ def extract_invoice(image_path: str | None, llm: VisionLLM, max_attempts: int = 
     raise ValueError(f"Extraction failed after {max_attempts} attempts: {last_error}")
 
 
-def make_groq_vision_llm(model: str | None = None, api_key: str | None = None, retries: int = 3) -> VisionLLM:
+def make_groq_vision_llm(model: str | None = None, api_key: str | None = None, retries: int = 5) -> VisionLLM:
     """Vision model on Groq. Set VISION_MODEL to change it (check console.groq.com -> Models)."""
     from groq import Groq
     client = Groq(api_key=api_key or os.environ["GROQ_API_KEY"])
@@ -77,7 +77,8 @@ def make_groq_vision_llm(model: str | None = None, api_key: str | None = None, r
             except Exception as error:   # 429 / 5xx -> wait and retry
                 if attempt == retries - 1 or not any(c in str(error) for c in ("429", "500", "503")):
                     raise
-                time.sleep(5 * 2 ** attempt)
+                # Free-tier limits count tokens per MINUTE, so wait long enough for the window to reset
+                time.sleep(20 * (attempt + 1) if "429" in str(error) else 5 * 2 ** attempt)
         return ""
 
     return llm
