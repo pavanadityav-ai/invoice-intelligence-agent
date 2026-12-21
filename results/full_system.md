@@ -2,4 +2,4 @@
 |---|---|---|---|---|---|
 | Full system (vision LLM) | 100.0% | 100.0% | 100.0% | 100.0% | ✅ |
 
-Invoices: 41 · extraction failures: 1
+Invoices: 41 · extraction failures: 0

@@ -468,7 +468,48 @@
   "packing": 250.0,
   "total": 111638.18
  },
- "invoice_018.png": null,
+ "invoice_018.png": {
+  "invoice_no": "GAT/2026/0018",
+  "date": "2026-11-12",
+  "seller": "Krishna Valley Exports",
+  "buyer": "Narmada Wholesale, Bhopal",
+  "items": [
+   {
+    "description": "Turmeric",
+    "quantity": 120.0,
+    "unit": "kg",
+    "rate": 115.5,
+    "amount": 13860.0
+   },
+   {
+    "description": "Copra",
+    "quantity": 360.0,
+    "unit": "kg",
+    "rate": 128.5,
+    "amount": 46260.0
+   },
+   {
+    "description": "Tender coconut",
+    "quantity": 550.0,
+    "unit": "piece",
+    "rate": 27.0,
+    "amount": 14850.0
+   },
+   {
+    "description": "Coir rope",
+    "quantity": 180.0,
+    "unit": "kg",
+    "rate": 17.0,
+    "amount": 3060.0
+   }
+  ],
+  "subtotal": 78030.0,
+  "forwarding_pct": 1.0,
+  "forwarding": 780.3,
+  "insurance": 234.09,
+  "packing": 1200.0,
+  "total": 80244.39
+ },
  "invoice_019.png": {
   "invoice_no": "GAT/2026/0011",
   "date": "2026-11-21",
